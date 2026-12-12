@@ -1,13 +1,13 @@
 {
   "name": "@lucy/prism",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Prism plugin for the Lucy language",
   "main": "lib/main.js",
   "files": [
     "lib"
   ],
   "scripts": {
-    "test": "node test/smoke.js"
+    "test": "node test/smoke.js && node test/view.js"
   },
   "repository": {
     "type": "git",
@@ -22,5 +22,8 @@
   "bugs": {
     "url": "https://github.com/lucydsl/lucy-prism/issues"
   },
-  "homepage": "https://github.com/lucydsl/lucy-prism#readme"
+  "homepage": "https://github.com/lucydsl/lucy-prism#readme",
+  "devDependencies": {
+    "prismjs": "^1.25.0"
+  }
 }
