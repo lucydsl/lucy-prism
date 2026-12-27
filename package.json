@@ -1,13 +1,13 @@
 {
   "name": "@lucy/prism",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "description": "Prism plugin for the Lucy language",
   "main": "lib/main.js",
   "files": [
     "lib"
   ],
   "scripts": {
-    "test": "node test/smoke.js && node test/view.js"
+    "test": "node test/smoke.js && node test/view.js && node test/values.js"
   },
   "repository": {
     "type": "git",
